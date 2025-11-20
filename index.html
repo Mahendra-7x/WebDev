@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mahendra | Software Developer</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+/* BACKGROUND */
+body {
+    background: #020c1b;
+}
+
+/* GLOBAL WRAPPER */
+.section {
+    width: 100%;
+    min-height: 85vh;
+    max-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+/* CUSTOM BLUE SCROLLBAR */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #011326; }
+::-webkit-scrollbar-thumb {
+    background: #0a84ff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #0a84ff;
+}
+
+/* HEADER TEXT */
+.title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    animation: fadeDown 1.5s ease forwards;
+}
+
+.blue {
+    color: #0a84ff;
+    text-shadow: 0 0 10px #0a84ff;
+}
+
+.typewriter {
+    margin-top: 15px;
+    font-size: 1.9rem;
+    height: 50px;
+    font-weight: 300;
+    color: #7cc9ff;
+}
+
+/* SECTION HEADERS */
+h3 {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+/* PARAGRAPH */
+p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 1.15rem;
+    opacity: 0.95;
+}
+
+/* PROJECT GRID */
+.project-grid {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    padding: 30px;
+    background: #06192d;
+    border-radius: 12px;
+    border: 1px solid #0a84ff40;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #0a84ff;
+    border-color: #0a84ff;
+}
+
+/* SOCIAL BUTTONS */
+.social-btns {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #06192d;
+    border-radius: 30px;
+    font-size: 1rem;
+    border: 1px solid #0a84ff70;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0 0 20px #0a84ff;
+    transform: translateY(-4px);
+    border-color: #0a84ff;
+}
+
+/* CONTACT FORM */
+form {
+    max-width: 550px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 14px;
+    background: #06192d;
+    border: 1px solid #0a84ff50;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 12px #0a84ff;
+    border-color: #0a84ff;
+}
+
+textarea {
+    height: 140px;
+    resize: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .title { font-size: 2.4rem; }
+    .typewriter { font-size: 1.4rem; }
+    h3 { font-size: 1.9rem; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- HOME -->
+<section id="home" class="section">
+    <h1 class="title">Hi, I'm <span class="blue">Mahendra</span></h1>
+    <h2 class="typewriter"></h2>
+
+    <div class="social-btns">
+        <a href="#" class="btn">GitHub</a>
+        <a href="#" class="btn">LinkedIn</a>
+        <a href="mailto:yourmail@gmail.com" class="btn">Gmail</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h3>About Me</h3>
+    <p>
+        I am a passionate software developer specializing in modern web development,
+        backend systems, and creating beautiful, smooth animated user experiences.
+        I focus on clean UI, performance, and building meaningful digital products.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h3>Projects</h3>
+
+    <div class="project-grid">
+        <div class="card">Project One</div>
+        <div class="card">Project Two</div>
+        <div class="card">Project Three</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h3>Contact Me</h3>
+
+    <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn" style="width: 100%; margin-top: 10px;">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Mahendra | Software Developer
+</footer>
+
+<script>
+/* TYPEWRITER EFFECT */
+const typeText = [
+    "Software Developer",
+    "Web Designer",
+    "Full-Stack Engineer",
+    "Tech Enthusiast"
+];
+
+let a = 0, b = 0;
+let removing = false;
+
+function typer() {
+    const elem = document.querySelector(".typewriter");
+    const word = typeText[a];
+
+    if (!removing) {
+        elem.innerHTML = word.substring(0, b++) + "|";
+        if (b > word.length) {
+            removing = true;
+            setTimeout(typer, 1200);
+            return;
+        }
+    } else {
+        elem.innerHTML = word.substring(0, b--) + "|";
+        if (b === 0) {
+            removing = false;
+            a = (a + 1) % typeText.length;
+        }
+    }
+    setTimeout(typer, removing ? 45 : 100);
+}
+typer();
+</script>
+
+</body>
+</html>
